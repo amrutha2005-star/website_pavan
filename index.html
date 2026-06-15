@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Forever Begins With You ❤️ — Pavan & Amrutha</title>
+    <meta name="description" content="A beautiful journey of love, care, and laughter celebrating Amrutha and Pavan's upcoming engagement, wedding, and shared milestones.">
+    <!-- Google Fonts for typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Canvas for Floating Hearts & Cherry Blossom Petals -->
+    <canvas id="animationCanvas"></canvas>
+
+    <!-- Music Player Control -->
+    <div class="music-player" id="musicPlayer" title="Play/Pause Background Music">
+        <div class="vinyl-disc" id="musicToggle">
+            <svg class="heart-music-icon" viewBox="0 0 24 24">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            <div class="music-wave" id="musicWave">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <audio id="bgMusic" loop>
+            <!-- Royalty-free gentle romantic piano track -->
+            <source src="https://assets.mixkit.co/music/preview/mixkit-beautiful-dream-493.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <!-- Navigation Menu -->
+    <nav class="navbar">
+        <div class="nav-brand">A & P</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about-him">About Him</a></li>
+            <li><a href="#timeline">Timeline</a></li>
+            <li><a href="#message">Our Letter</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero-section">
+        <div class="hero-content">
+            <div class="floral-wreath">
+                <svg viewBox="0 0 100 100" class="wreath-svg">
+                    <!-- Elegant floral decorative path -->
+                    <path d="M 50 10 A 40 40 0 1 0 50 90 A 40 40 0 1 0 50 10 Z" fill="none" stroke="rgba(197, 160, 89, 0.4)" stroke-width="1.5" stroke-dasharray="3, 3" />
+                </svg>
+                <div class="wreath-inner">
+                    <span class="heart-divider">♥</span>
+                </div>
+            </div>
+            <h1 class="main-title">My Forever Begins With You ❤️</h1>
+            <p class="couple-names">Amrutha & Pavan</p>
+            <p class="tagline">Two hearts, one journey, writing a lifetime of beautiful chapters.</p>
+            <a href="#gallery" class="btn-scroll">
+                <span>Discover Our Journey</span>
+                <svg class="chevron-down" viewBox="0 0 24 24">
+                    <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                </svg>
+            </a>
+        </div>
+    </header>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+        <div class="section-decor top-decor">
+            <span class="flower-icon">✿</span>
+            <span class="decor-line"></span>
+            <span class="flower-icon">✿</span>
+        </div>
+        <h2 class="section-title">Photo Gallery</h2>
+        <p class="section-subtitle">Visual snapshots of our shared laughter, sweetest memories, and looking forward to our future.</p>
+
+        <!-- Gallery Filters -->
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">All Moments</button>
+            <button class="filter-btn" data-filter="memories">Cherished Memories</button>
+            <button class="filter-btn" data-filter="upcoming">Upcoming Milestones</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid">
+            <!-- 1. Couple photo (Us) -->
+            <div class="gallery-item memories" id="gallery-couple">
+                <div class="gallery-card">
+                    <div class="img-container">
+                        <img src="assets/mall_group.jpg" alt="Amrutha and Pavan surrounded by family" loading="lazy">
+                        <div class="img-overlay">
+                            <span class="overlay-icon">♥</span>
+                        </div>
+                    </div>
+                    <div class="card-details">
+                        <span class="card-tag">Us</span>
+                        <h3>Moments with Family</h3>
+                        <p class="card-desc">Sharing simple, happy times with family. The warmth of being together fills our hearts with joy.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Pelli Choopulu -->
+            <div class="gallery-item memories" id="gallery-pelli">
+                <div class="gallery-card">
+                    <div class="img-container">
+                        <img src="assets/pelli_choopulu.jpg" alt="Pelli Choopulu ceremony on March 28, 2026" loading="lazy">
+                        <div class="img-overlay">
+                            <span class="overlay-icon">✿</span>
+                        </div>
+                    </div>
+                    <div class="card-details">
+                        <span class="card-tag">Milestone</span>
+                        <h3>Pelli Choopulu</h3>
+                        <p class="card-date">March 28, 2026</p>
+                        <p class="card-desc">Where our families first united, and our hearts took their very first steps toward forever.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Special memory: Watch gift -->
+            <div class="gallery-item memories" id="gallery-watch">
+                <div class="gallery-card">
+                    <div class="img-container">
+                        <img src="assets/watch.jpg" alt="Rose gold Michael Kors watch gift" loading="lazy">
+                        <div class="img-overlay">
+                            <span class="overlay-icon">⌚</span>
+                        </div>
+                    </div>
+                    <div class="card-details">
+                        <span class="card-tag">Special Memory</span>
+                        <h3>A Gift of Time</h3>
+                        <p class="card-date">April 11, 2026</p>
+                        <p class="card-desc">A gorgeous rose gold Michael Kors watch he surprised me with. A symbol of the timelessness of his thoughtfulness.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Special memory: Sweet Gift -->
+            <div class="gallery-item memories" id="gallery-chocolate">
+                <div class="gallery-card">
+                    <div class="img-container">
+                        <img src="assets/chocolate.jpg" alt="Cadbury Dairy Milk Silk Chocolate" loading="lazy">
+                        <div class="img-overlay">
+                            <span class="overlay-icon">🍫</span>
+                        </div>
+                    </div>
+                    <div class="card-details">
+                        <span class="card-tag">Sweet Touch</span>
+                        <h3>Sweeter Moments</h3>
+                        <p class="card-date">April 11, 2026</p>
+                        <p class="card-desc">Accompanying the watch, the sweetness of Silk chocolate made this day absolutely perfect and unforgettable.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Upcoming Engagement -->
+            <div class="gallery-item upcoming" id="gallery-engagement">
+                <div class="gallery-card placeholder-card gold-border">
+                    <div class="card-inner-design">
+                        <div class="ring-animation">
+                            <svg class="ring-svg" viewBox="0 0 100 100">
+                                <circle cx="42" cy="55" r="20" fill="none" stroke="#C5A059" stroke-width="2.5" />
+                                <circle cx="58" cy="55" r="20" fill="none" stroke="#B76E79" stroke-width="2.5" />
+                                <polygon points="42,30 46,35 38,35" fill="#C5A059" />
+                            </svg>
+                        </div>
+                        <div class="card-details-center">
+                            <span class="card-tag">Upcoming Milestone</span>
+                            <h3>The Engagement</h3>
+                            <p class="card-date">July 5, 2026</p>
+                            <!-- Countdown Container -->
+                            <div class="countdown" id="engagement-countdown" data-date="2026-07-05T00:00:00">
+                                <div class="countdown-item">
+                                    <span class="days">00</span>
+                                    <span class="unit">Days</span>
+                                </div>
+                                <div class="countdown-item">
+                                    <span class="hours">00</span>
+                                    <span class="unit">Hrs</span>
+                                </div>
+                                <div class="countdown-item">
+                                    <span class="minutes">00</span>
+                                    <span class="unit">Mins</span>
+                                </div>
+                                <div class="countdown-item">
+                                    <span class="seconds">00</span>
+                                    <span class="unit">Secs</span>
+                                </div>
+                            </div>
+                            <p class="countdown-caption">Till we officially promise forever.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Upcoming Wedding -->
+            <div class="gallery-item upcoming" id="gallery-wedding">
+                <div class="gallery-card placeholder-card gold-border">
+                    <div class="card-inner-design">
+                        <div class="mandap-animation">
+                            <svg class="mandap-svg" viewBox="0 0 100 100">
+                                <!-- Elegant floral gate style graphic -->
+                                <path d="M20,80 L20,35 A30,30 0 0,1 80,35 L80,80" fill="none" stroke="#B76E79" stroke-width="2.5" />
+                                <line x1="15" y1="80" x2="85" y2="80" stroke="#C5A059" stroke-width="3" />
+                                <path d="M50,15 L50,25" stroke="#C5A059" stroke-width="2" />
+                                <path d="M47,25 Q50,29 53,25 Z" fill="#C5A059" />
+                            </svg>
+                        </div>
+                        <div class="card-details-center">
+                            <span class="card-tag">Upcoming Milestone</span>
+                            <h3>Our Wedding</h3>
+                            <p class="card-date">August 20–21, 2026</p>
+                            <!-- Countdown Container -->
+                            <div class="countdown" id="wedding-countdown" data-date="2026-08-20T00:00:00">
+                                <div class="countdown-item">
+                                    <span class="days">00</span>
+                                    <span class="unit">Days</span>
+                                </div>
+                                <div class="countdown-item">
+                                    <span class="hours">00</span>
+                                    <span class="unit">Hrs</span>
+                                </div>
+                                <div class="countdown-item">
+                                    <span class="minutes">00</span>
+                                    <span class="unit">Mins</span>
+                                </div>
+                                <div class="countdown-item">
+                                    <span class="seconds">00</span>
+                                    <span class="unit">Secs</span>
+                                </div>
+                            </div>
+                            <p class="countdown-caption">Till we walk hand in hand forever.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Him Section -->
+    <section id="about-him" class="section about-him-section">
+        <div class="section-decor">
+            <span class="flower-icon">✿</span>
+            <span class="decor-line"></span>
+            <span class="flower-icon">✿</span>
+        </div>
+        <h2 class="section-title">About Him</h2>
+        
+        <div class="about-container">
+            <!-- Left Side: Fiancé photo in elegant vintage border -->
+            <div class="about-image-wrapper">
+                <div class="polaroid-frame">
+                    <img src="assets/fiance.jpg" alt="Pavan - The Groom-to-be">
+                    <div class="polaroid-caption">Pavan ❤️</div>
+                </div>
+                <div class="flower-accents">
+                    <div class="flower-acc-1">❀</div>
+                    <div class="flower-acc-2">❀</div>
+                </div>
+            </div>
+
+            <!-- Right Side: Details about personality -->
+            <div class="about-details">
+                <div class="about-card animate-on-scroll">
+                    <div class="about-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    </div>
+                    <h3>Kindness & Good Heart</h3>
+                    <p>He has a deeply kind nature and a warm, good-hearted personality. He makes everyone feel valued, and his presence brings a serene comfort that makes my heart feel completely at home.</p>
+                </div>
+
+                <div class="about-card animate-on-scroll" style="transition-delay: 0.15s;">
+                    <div class="about-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 2c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10zm1 14h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>
+                    </div>
+                    <h3>His Sarcastic Humor</h3>
+                    <p>His quick sarcastic wit is something I absolutely adore! He possesses a unique ability to make me laugh effortlessly, adding sparks of pure joy, lightheartedness, and smiles to our everyday life.</p>
+                </div>
+
+                <div class="about-card animate-on-scroll" style="transition-delay: 0.3s;">
+                    <div class="about-icon">
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                    <h3>His Gentle Care</h3>
+                    <p>Even before our engagement, the way he showered me with pure, genuine care touched my heart at its absolute deepest. He has been my steadfast support, showing a thoughtfulness that I cherish more than words can express.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="section timeline-section">
+        <div class="section-decor">
+            <span class="flower-icon">✿</span>
+            <span class="decor-line"></span>
+            <span class="flower-icon">✿</span>
+        </div>
+        <h2 class="section-title">Our Timeline</h2>
+        <p class="section-subtitle">A look back at the sweet dates we've shared, and looking forward to the beautiful milestones ahead.</p>
+
+        <div class="timeline-container">
+            <div class="timeline-line"></div>
+
+            <!-- Item 1: Pelli Choopulu -->
+            <div class="timeline-item left animate-on-scroll">
+                <div class="timeline-content">
+                    <div class="timeline-date">March 28, 2026</div>
+                    <h3>Pelli Choopulu</h3>
+                    <p>The beautiful beginning where our families officially met and set the stage for our lifelong connection. A day of conversation, laughter, and shy smiles.</p>
+                    <span class="timeline-icon">✿</span>
+                </div>
+            </div>
+
+            <!-- Item 2: Watch Gift -->
+            <div class="timeline-item right animate-on-scroll">
+                <div class="timeline-content">
+                    <div class="timeline-date">April 11, 2026</div>
+                    <h3>A Gift of Timeless Love</h3>
+                    <p>He surprised me with a gorgeous rose gold watch and delicious Silk chocolate. More than a gift, it was a warm reminder of his thoughtful nature and caring presence.</p>
+                    <span class="timeline-icon">⌚</span>
+                </div>
+            </div>
+
+            <!-- Item 3: Engagement -->
+            <div class="timeline-item left upcoming-timeline animate-on-scroll">
+                <div class="timeline-content">
+                    <div class="timeline-date">July 5, 2026 (Upcoming)</div>
+                    <h3>Our Engagement</h3>
+                    <p>The formal promise to spend our lives together. A beautiful milestone counting down, bringing us one step closer to becoming husband and wife.</p>
+                    <span class="timeline-icon">💍</span>
+                </div>
+            </div>
+
+            <!-- Item 4: Wedding -->
+            <div class="timeline-item right upcoming-timeline animate-on-scroll">
+                <div class="timeline-content">
+                    <div class="timeline-date">August 20–21, 2026 (Upcoming)</div>
+                    <h3>The Big Wedding Days</h3>
+                    <p>Two beautiful days of traditional celebrations, vows, and ceremonies. The official start of our happily ever after, walking hand-in-hand forever.</p>
+                    <span class="timeline-icon">💒</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message to My Fiancé Section -->
+    <section id="message" class="section message-section">
+        <div class="section-decor">
+            <span class="flower-icon">✿</span>
+            <span class="decor-line"></span>
+            <span class="flower-icon">✿</span>
+        </div>
+        <h2 class="section-title">My Note to Him</h2>
+        <p class="section-subtitle">Click the envelope below to read the heartfelt letter I wrote for my soulmate.</p>
+
+        <div class="envelope-wrapper">
+            <div class="envelope" id="envelope">
+                <div class="envelope-front"></div>
+                <div class="envelope-back"></div>
+                <div class="envelope-top-flap"></div>
+                <!-- Interactive Seal -->
+                <div class="wax-seal" id="waxSeal">
+                    <span class="seal-heart">❤</span>
+                </div>
+                
+                <!-- The Love Letter -->
+                <div class="letter" id="loveLetter">
+                    <div class="letter-inner">
+                        <div class="letter-header">
+                            <span class="salutation">My Dearest Pavan,</span>
+                        </div>
+                        <div class="letter-body">
+                            <p>You are my kind-hearted soulmate whose sarcasm makes me smile every day. From our pelli choopulu to the upcoming engagement and wedding, every moment with you is priceless.</p>
+                            <p>I cherish the watch you gifted me, not just as a token, but as a symbol of your thoughtfulness. Even before our engagement, the way you cared for me touched my heart deeply.</p>
+                            <p>I am blessed to walk this journey with you, hand in hand, forever.</p>
+                        </div>
+                        <div class="letter-footer">
+                            <span class="signature">With all my love,</span>
+                            <span class="signed-name">Amrutha</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Send Love Button -->
+        <div class="love-trigger-container">
+            <button class="btn-love" id="btnLove">
+                <span class="btn-text">Shower Love</span>
+                <span class="btn-icon">❤️</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p class="footer-note">Handcrafted with ♥ for Pavan</p>
+        <p class="copyright">&copy; 2026 Amrutha & Pavan. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
